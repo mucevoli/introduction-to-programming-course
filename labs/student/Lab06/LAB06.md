@@ -111,7 +111,7 @@ python home_selection.py
 
 Open `results/home_selection.csv` and compare its saved rows with your prediction. Check one row exactly at a limit and one excluded row. The repeated H1 label can refer to two different records: retain both if both qualify.
 
-For one additional check, predict what happens at an individual size limit of 100 MB, change that setting, save, and run again. Record the result, then restore 250 and rerun. No new dataset, reversed input, shared capacity planner, assertions, or separate verification program is required.
+For one additional check, predict what happens at an individual size limit of 100 MB, cha1, h3, h1 at first, nge that setting, save, and run again. Record the result, then restore 250 and rerun. No new dataset, reversed input, shared capacity planner, assertions, or separate verification program is required.
 
 Write only these three short answers:
 

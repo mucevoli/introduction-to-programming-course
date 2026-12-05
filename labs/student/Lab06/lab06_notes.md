@@ -23,8 +23,16 @@ Agreed stopping point, if setup or time prevented completion:
 
 Predicted selected labels and sizes at an individual limit of 250 MB, before running:
 
+prediction and output matched
+
 Observed saved rows, and any explanation of a mismatch:
+
+h1, h3, h1
 
 Prediction and observed result at 100 MB:
 
+just h1, but the second one, because the first one is above a 100
+
 One suggestion I accepted or changed and the example that checked it, or my own check if I used no LLM:
+
+I did use an llm to check my function, because it did not work when i tested it it saved NaN, turned out you cannot put a ":" in the string name of the saved inputs in the dictonary... I mean like {"name: ": "value"}. Changed it to {"name": "value"} and it worked. I think it has to do with how pandas deals with converting dictonaries to files and vice versa
