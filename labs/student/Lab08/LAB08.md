@@ -122,6 +122,8 @@ python map_offsets.py --before 2004-09-27 --after 2004-10-04 --show-saf --output
 ```
 
 - Check that each map title shows the dates from its command. Record the number of usable offsets in each CSV.
+
+
 - Use the POMM row to calculate how the signed East and North estimates changed from the standard run to the later run. Describe whether the arrow became longer or shorter.
 - Compare the CAND status in the two CSVs. Use `data/positions/CAND.csv` to explain the change.
 - In one sentence, explain what extra period of motion the later run includes.
